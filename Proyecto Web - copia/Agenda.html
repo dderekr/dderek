@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Agendar Viajes y Eventos</title>
+    <link rel="stylesheet" href="src/css/agenda.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Agenda Nuevo Evento</h1>
+            <p>Programa tu Agenda Personal</p>
+        </header>
+
+        <form id="formulario-agendar" class="formulario">
+            <div class="campo">
+                <label for="titulo">Título del Evento:</label>
+                <input type="text" id="titulo" name="titulo" required>
+            </div>
+
+            <div class="campo">
+                <label for="tipo">Tipo:</label>
+                <select id="tipo" name="tipo">
+                    <option value="">Selecciona tu Evento</option>
+                    <option value="viaje">Viaje</option>
+                    <option value="evento">Evento</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="fecha">Fecha:</label>
+                <input type="date" id="fecha" name="fecha" required>
+            </div>
+
+            <div class="campo">
+                <label for="hora">Hora:</label>
+                <input type="time" id="hora" name="hora" required>
+            </div>
+
+            <div class="campo">
+                <label for="descripcion">Descripción:</label>
+                <textarea id="descripcion" name="descripcion" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="btn-agendar">Agendar Evento</button>
+        </form>
+
+        <div id="eventos-agendados" class="eventos-lista">
+            <h2>Eventos Agendados</h2>
+            <div id="lista-eventos"></div>
+        </div>
+    </div>
+
+    <script src="src/js/agenda.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel Administrador</title>
+    <link rel="stylesheet" href="src/css/admin.css">
+</head>
+
+<body>
+
+    <h1>Panel de Administración</h1>
+
+    <!-- Login de administrador -->
+    <div id="loginAdmin">
+        <h3>Ingresar como administrador</h3>
+
+        <input type="password" id="passAdmin" placeholder="Contraseña">
+
+        <button id="btnEntrarAdmin">Entrar</button>
+
+        <p id="errorpass" style="color:red; display: none;">Contraseña incorrecta</p>
+    </div>
+
+    <!-- Panel de descuentos (oculto hasta que ponga contraseña) -->
+    <div id="panelDescuentos" style="display:none; margin-top: 20px;">
+
+        <h2>Asignar descuento</h2>
+
+        <label>Nombre del evento/viaje EXACTO:</label>
+        <input id="nombreElemento" type="text" placeholder="Ej: Cancun Quintanaroo">
+
+        <label>Porcentaje de descuento (%):</label>
+        <input id="descuento" type="number" min="1" max="90">
+
+        <label>Fecha de expiración:</label>
+        <input id="fechaLimite" type="date">
+
+        <button id="guardarDescuento">Guardar descuento</button>
+
+        <h3>Descuentos activos:</h3>
+        <div id="listaDescuentos"></div>
+
+    </div>
+
+    <script src="src/js/descuentos.js"></script>
+</body>
+</html>

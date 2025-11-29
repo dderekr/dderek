@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi Cuenta - Trip&Event</title>
+  <link rel="stylesheet" href="src/css/cuenta.css">
+</head>
+
+<body>
+    <div class="diseño">
+        <aside class="menu-lateral">
+            <div class="logo">Trip&Event </div>
+
+            <nav class="navbar">
+                <ul>    
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="viajes.html">Viajes</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="Agenda.html">Agendar</a></li>
+                    <li><a href="Servicio.html">Servicio al cliente</a></li>
+                </ul>
+            </nav>
+
+            <small class="firma">© Trip&Event</small>
+        </aside>
+
+        <main class="contenido">
+            <header class="encabezado">
+                <h1>Mi cuenta</h1>
+            </header>
+
+            <section class="panel-perfil">
+                <div class="perfil-izquierda">
+                    <div class="avatar-contenedor">
+                        <img id="imagenPerfil" src="imagenes/avatar.jpg" alt="Avatar">
+                        <label for="archivoPerfil" class="btn-subir">Cambiar foto</label>
+                        <input id="archivoPerfil" type="file" accept="image/*" hidden>
+
+                    </div>
+
+                </div>
+
+                <div class="perfil-derecha">
+                    <div class="campo">
+                        <label>Nombre</label>
+                        <input id="nombreUsuario" type="text" placeholder="Tu nombre">
+
+                    </div>
+
+                    <div class="campo">
+                        <label>Correo</label>
+                        <input id="correoUsuario" type="text" disabled>
+
+                    </div>
+
+                    <div class="fila-botones">
+                        <button id="guardarPerfil" class="btn guardar">Guardar cambios</button>
+                        <button id="cerrarSesion"  class="btn rojo">Cerrar sesion</button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="tarjetas">
+
+                <div class="tarjeta-compras">
+                    <h2>Historial de compras</h2>
+
+                    <h3>Total gastado: <span id="totalGastado">$0</span></h3>
+
+                    <div id="listaCompras" class="lista"></div>
+                </div>
+
+                <div class="tarjeta-favoritos">
+                    <h2>Favoritos</h2>
+                    <div id="listaFavoritos" class="lista"></div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+    </div>
+
+    <script src="src/js/cuenta.js"></script>
+    
+</body>
+</html>

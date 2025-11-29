@@ -1,0 +1,223 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.diseño{
+    display: flex;
+    height: 100vh;
+    background: #f0f0f0;
+}
+
+.navbar ul li a {
+    font-size: 18px;
+    padding: 20px;
+    color: #FFFFFF;
+    font-weight: 600;
+    display: block;
+}
+
+.menu-lateral{
+    width: 260px;
+    background: #0A2342;
+    color: #fff;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.menu-lateral .logo {
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.menu-links{
+    display: flex;
+    flex-direction: column;
+}
+
+.link{
+    color: #bbb;
+    padding: 12px 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-bottom: 8px;
+    transform: .2s;
+}
+
+.link:hover{
+    background: #333;
+    color: #fff;
+}
+
+.link.activo {
+    background: #ff6b00;
+    color: #fff;
+}
+
+.firma{
+    text-align: center;
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+.contenido{
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+}
+
+.encabezado h1 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.tarjeta{
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 15%);
+}
+
+.panel-perfil{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.avatar-contenedor {
+    text-align: center;
+}
+
+.avatar-contenedor img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #005eff;
+}
+
+.btn-subir {
+    display: inline-block;
+    margin-top: 10px;
+    background: #005eff;
+    color: white;
+    padding: 7px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.campo {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.campo input{
+    padding: 10px;
+    border-radius: 8px;
+    border:1px solid #bbb;
+    background: #fff;
+}
+
+.campo input:disabled{
+    background: #eaeaea;
+}
+
+.fila-botones{
+    display: flex;
+    gap: 10px;
+}
+
+.btn{
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.guardar{
+    background: #00b050;
+    color: white;
+}
+
+.rojo{
+    background: #d00000;
+    color: white;
+}
+
+.tarjetas{
+    display: grid ;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.lista {
+    margin-top: 10px;
+    padding: 10px;
+    min-height: 80px;
+    background: #fafafa;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.item{
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.item:last-child{
+    border-bottom: none;
+}
+
+.item-compra{
+    background: #FFFFFF;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.item-compra.remover{
+    opacity: 0;
+    transform: scale(0.9);
+    transition: 0.3s ease;
+}
+
+.item-compra h3{
+    margin-bottom: 8px;
+}
+
+.total-gastado{
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.btnEliminar {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background 0.3s ease, transform 0.2s ease
+}
+
+.btnEliminar:hover{
+    background: #e60000;
+    transform: scale(1.05);
+}

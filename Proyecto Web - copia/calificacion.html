@@ -1,0 +1,65 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calificar Servicio</title>
+    <link rel="stylesheet" href="src/css/calificacion.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calificacion-card">
+            <header class="calificacion-header">
+                <h1>Califica Nuestro Servicio</h1>
+                <p>Tu opinion nos ayuda a mejorar</p>
+                <button id="btn-cerrar" class="btn-cerrar">×</button>
+            </header>
+
+            <form id="form-calificacion" class="form-calificacion">
+                <div class="campo-calificacion">
+                    <label>¿Como calificarias la atencion recibida?</label>
+                    <div class="estrellas" id="estrellas">
+                        <span class="estrella" data-value="1">★</span>
+                        <span class="estrella" data-value="2">★</span>
+                        <span class="estrella" data-value="3">★</span>
+                        <span class="estrella" data-value="4">★</span>
+                        <span class="estrella" data-value="5">★</span>
+                    </div>
+                    <div id="texto-calificacion" class="texto-calificacion">
+                        Selecciona una calificacion
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="comentario">Comentarios adicionales:</label>
+                    <textarea 
+                        id="comentario" 
+                        name="comentario" 
+                        rows="4" 
+                        placeholder="Cuentanos mas sobre tu experiencia..."
+                    ></textarea>
+                </div>
+
+                <div class="botones">
+                    <button type="submit" class="btn-enviar" disabled>
+                        Enviar Calificacion
+                    </button>
+                    <button type="button" class="btn-saltar" id="btn-saltar">
+                        Saltar por ahora
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de confirmacion -->
+    <div id="modal-confirmacion" class="modal">
+        <div class="modal-content">
+            <h2>¡Gracias por tu calificacion!</h2>
+            <p>Tu opinion es muy importante para nosotros.</p>
+            <button id="btn-cerrar-modal" class="btn-aceptar">Aceptar</button>
+        </div>
+    </div>
+
+    <script src="src/js/calificacion.js"></script>
+</body>
+</html>

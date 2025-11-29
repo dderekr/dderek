@@ -1,0 +1,109 @@
+body{
+    font-family:  Arial, sans-serif;
+    background: #f3f4f6;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+h1{
+    text-align: center;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+#loginAdmin{
+    background: #fff;
+    width: 400px;
+    margin: 0 auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+#loginAdmin h3{
+    text-align: center;
+}
+
+#loginAdmin input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 12px;
+    border: 1 solid #bbb;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#loginAdmin button{
+    width: 100%;
+    background: #4A8DFF;
+    color: white;
+    border: none;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#loginAdmin button:hover{
+    background: #1d6dff;
+}
+
+#panelDescuentos{
+    background: #fff;
+    width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow:  0 4px 15px rgba(0,0,0,0.15);
+}
+
+#panelDescuentos h2,
+#panelDescuentos h3 {
+    text-align: center;
+}
+
+#panelDescuentos input,
+#panelDescuentos select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 12px;
+    border: 1 solid #bbb;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#guardarDescuento {
+    background: #2ECC71;
+    color: white;
+    width: 100%;
+    border: none;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#guardarDescuento:hover{
+    background:#28b765;
+}
+
+#listaDescuentos{
+    margin-top: 20px;
+    padding: 15px;
+    background: #f7f7f7;
+    border-radius: 10px;
+}
+
+.desc-item{
+    background:  #eef4ff;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border-left: 5px solid #4A8DFF;
+    font-size: 15px;
+}
